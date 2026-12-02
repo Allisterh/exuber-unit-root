@@ -1,129 +1,130 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/index.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.ds_radf.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_distr.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_obj.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/autoplot2.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/calc_pvalue.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/datestamp.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/diagnostics.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/exuber-defunct.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/exuber-deprecated.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/exuber.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/index-rd.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/install_exuberdata.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/pipe.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/ps_tb.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/psy_minw.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf_crit.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf_mc_cv.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf_sb_cv.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf_wb_cv.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/radf_wb_cv2.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/reexports.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/scale_exuber_manual.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/series_names.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_blan.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_data.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_div.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_evans.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_ps1.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_psy1.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/sim_psy2.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/summary.radf_obj.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy.ds_radf.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_cv.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_distr.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_obj.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy_join.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/reference/tidy_join.radf_obj.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/articles/exuber.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/articles/plotting.html</loc>
-  </url>
-  <url>
-    <loc>https://kvasilopoulos.github.io/exuber/articles/simulation.html</loc>
-  </url>
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://kvasilopoulos.github.io/exuber/404.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/CLAUDE.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/CODE_OF_CONDUCT.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/CONTRIBUTING.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/ISSUE_TEMPLATE.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/LICENSE-text.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/LICENSE.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/SUPPORT.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/alternative-tests.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/co-explosivity.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/dating-methods.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/experimental-methods.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/exuber.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/index.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/monitoring.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/naming-and-analysis.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/plotting.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/radf-tt.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/root-inference.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/simulation.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/articles/volatility-robust-radf.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/authors.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/index.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/news/index.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/augment.radf_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/augment.radf_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/augment_join.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/augment_join.radf_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.cobubble_test_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.contagion_reg_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.cusum_test_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.dating_hls_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.dating_hlw_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.dating_knp_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.dating_pdc_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.ds_radf.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.lbi_test_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.monitor_cusum_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.monitor_lbi_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.monitor_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.monitor_quantile_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.quantile_test_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_distr.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_recovery_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.radf_sbz_union_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.rootstamp_episodes.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.rootstamp_est.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot.ssu_test_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/autoplot2.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/calc_pvalue.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/cobubble_test.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/contagion_reg.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/crit_cache_dir.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/cusum_test.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/datestamp.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/dating_hls.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/dating_hlw.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/dating_knp.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/dating_pdc.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/diagnostics.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/exuber-defunct.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/exuber-deprecated.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/exuber.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/exuber_functions.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/fetch_crit_bucket.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/index-rd.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/lbi_test.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/monitor.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/monitor_cusum.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/monitor_lbi.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/monitor_quantile.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/parse_crit_bin.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/pipe.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/ps_tb.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/psy_minw.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/quantile_test.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_common.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_common_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_kp.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_mc_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_recovery.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_recovery_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sb_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sbz.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sbz_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sbz_union.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sign.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sign_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sign_dm.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_sign_dm_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_tt.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_tt_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_wb_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/radf_wb_ps_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/reexports.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/rootstamp.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/scale_exuber_manual.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/series_names.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_blan.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_coexplosive.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_common.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_data.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_div.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_evans.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_falsebubble.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_fi.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_innov.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_mar.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_msbubble.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_ps1.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_psy1.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_psy2.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_tree.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_vol_break.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_vol_cir.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_vol_garch.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/sim_vol_sv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/ssu_test.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/summary.radf_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy.ds_radf.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_cv.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_distr.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy.radf_obj.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy_join.html</loc></url>
+<url><loc>https://kvasilopoulos.github.io/exuber/reference/tidy_join.radf_obj.html</loc></url>
 </urlset>
+
